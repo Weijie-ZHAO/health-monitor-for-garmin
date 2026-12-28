@@ -21,7 +21,7 @@ from . import theme
 
 URL = "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
 CREDIT = "© OpenStreetMap contributors"
-AGENT = f"GarminMonitor/{__version__} (personal desktop app)"
+AGENT = f"GarminMonitor/{__version__} (+https://github.com/Weijie-ZHAO/health-monitor-for-garmin)"
 TILE, MIN_ZOOM, MAX_ZOOM = 256, 2, 18
 KEPT = 200  # 内存里最多留这么多块
 DISK = 100 * 1024 * 1024
